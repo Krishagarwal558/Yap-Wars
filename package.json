@@ -1,0 +1,26 @@
+{
+  "name": "yap-wars-bot",
+  "version": "1.0.0",
+  "description": "Yap Wars Discord roast battle bot with Groq moderation, AI scoring, MongoDB progression, and seasonal leaderboards.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node scripts/deploy-commands.js",
+    "mongo:install": "powershell -ExecutionPolicy Bypass -File scripts/install-mongo-portable.ps1",
+    "mongo:start": "powershell -ExecutionPolicy Bypass -File scripts/start-mongo-portable.ps1",
+    "mongo:stop": "powershell -ExecutionPolicy Bypass -File scripts/stop-mongo-portable.ps1",
+    "check": "node --check src/index.js && node --check scripts/deploy-commands.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.4",
+    "dotenv": "^16.6.1",
+    "mongoose": "^8.7.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
