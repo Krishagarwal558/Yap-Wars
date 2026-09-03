@@ -1,5 +1,8 @@
 # Yap Wars
 
+> [!NOTE]
+> **Development Note:** This repository was published after the initial development phase. The GitHub commit history therefore does not represent the complete development timeline.
+
 Yap Wars is a Discord.js v14 bot for competitive 1v1 roast battles. Players write the roasts; Groq moderates and scores them; the crowd anonymously votes on which roast cooked harder.
 
 ## Features
